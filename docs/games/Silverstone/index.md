@@ -55,7 +55,15 @@ Zeke Hames于2002年从家乡银石镇撤离。对于引发撤离的缘由，他
 - 程序处理：Fin无名，雨笋，
 - 图标：-1℃
 - 当前汉化版本：3.0
+- 当前Windows补丁：<a class="dl-btn" href="https://github.com/yuanxing689/YuanXingWebsite/releases/download/%E9%93%B6%E7%9F%B3/Silverstone-0.3.1-win.zip">
+  <span class="dl-btn__icon">⬇</span>
+  <span class="dl-btn__text">下载 Windows 汉化补丁 3.0</span>
+</a>
 
+- 当前安卓汉化版本：<a class="dl-btn" href="https://github.com/yuanxing689/YuanXingWebsite/releases/download/%E9%93%B6%E7%9F%B3/Silverstone-0.3.1-A.zip">
+  <span class="dl-btn__icon">⬇</span>
+  <span class="dl-btn__text">下载安卓汉化补丁 v3.0</span>
+</a>
 
 ## 作者原链接
 ::: media-strip 4

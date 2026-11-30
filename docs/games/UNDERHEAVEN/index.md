@@ -59,8 +59,18 @@ Ash的一生充满坎坷，即便在眼下这场麻烦之前也是如此。他�
 5. 为部分内容添加Wikipedia链接
 6. 翻译仅供玩家参考交流，不代表当前汉化的最高品质。如遇错字、病句、译文偏离原意或严重失真请QQ反馈
 
-## 汉化人员
-### 参考游戏设置页人员名单
+
+## 汉化
+参考游戏人员名单
+- 当前Windows补丁：<a class="dl-btn" href="https://github.com/yuanxing689/YuanXingWebsite/releases/download/%E5%A4%A9%E5%A0%82%E4%B8%8B/UnderHeaven-8.2.3_public-Chinese.rpa">
+  <span class="dl-btn__icon">⬇</span>
+  <span class="dl-btn__text">下载 Windows 汉化补丁 v8.3.2</span>
+</a>
+
+- 当前安卓汉化版本：<a class="dl-btn" href="https://github.com/yuanxing689/YuanXingWebsite/releases/download/%E5%A4%A9%E5%A0%82%E4%B8%8B/UnderHeaven-8.2.3_public.apk">
+  <span class="dl-btn__icon">⬇</span>
+  <span class="dl-btn__text">下载安卓汉化补丁 v8.3.2</span>
+</a>
 
 ## 作者原链接
 

@@ -40,6 +40,15 @@ draft: false
 - 校对：hank
 - 程序处理：Fin无名，雨笋
 - 当前汉化版本：1
+- 当前Windows补丁：<a class="dl-btn" href="https://github.com/yuanxing689/YuanXingWebsite/releases/download/%E5%A4%A7%E9%B8%A1%E5%B7%B4%E5%85%88%E7%94%9F/pc.zip">
+  <span class="dl-btn__icon">⬇</span>
+  <span class="dl-btn__text">下载 Windows 汉化补丁</span>
+</a>
+
+- 当前安卓汉化版本：<a class="dl-btn" href="https://github.com/yuanxing689/YuanXingWebsite/releases/download/%E5%A4%A7%E9%B8%A1%E5%B7%B4%E5%85%88%E7%94%9F/an.apk">
+  <span class="dl-btn__icon">⬇</span>
+  <span class="dl-btn__text">下载安卓汉化补丁</span>
+</a>
 
 ::: media-strip 4
 [![itch.io](/images/home/itch-io.webp)](https://kingoliard.itch.io/mr-big)

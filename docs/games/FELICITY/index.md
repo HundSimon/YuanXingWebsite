@@ -51,8 +51,16 @@ Reyald，一只悲伤的狼，一只孤独的狼，一只拥有着破烂酒吧�
 - 翻译：Fin无名，hank
 - 校对：hank
 - 程序处理：Fin无名，雨笋
-- 当前汉化版本：8
+- 当前汉化版本：3.0.1
+- 当前Windows补丁：<a class="dl-btn" href="https://github.com/yuanxing689/YuanXingWebsite/releases/download/Felicity/FELICITY-3.0.1-pc.zip">
+  <span class="dl-btn__icon">⬇</span>
+  <span class="dl-btn__text">下载 Windows 汉化补丁 v3.0.1</span>
+</a>
 
+- 当前安卓汉化版本：<a class="dl-btn" href="https://github.com/yuanxing689/YuanXingWebsite/releases/download/Felicity/com.aroy.felicity-release.apk">
+  <span class="dl-btn__icon">⬇</span>
+  <span class="dl-btn__text">下载安卓汉化补丁 v3.0.1</span>
+</a>
 
 ## 作者原链接
 ::: media-strip 4
