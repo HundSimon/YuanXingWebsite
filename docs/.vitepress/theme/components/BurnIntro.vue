@@ -369,6 +369,12 @@ function finish() {
 
 function onKey(e) { if (e.key === 'Enter' || e.key === ' ') startBurn() }
 
+function onTap(e) {
+  e.stopPropagation()
+  e.preventDefault()
+  startBurn()
+}
+
 onMounted(async () => {
   await nextTick()
   // 会话内已播过则直接跳过
