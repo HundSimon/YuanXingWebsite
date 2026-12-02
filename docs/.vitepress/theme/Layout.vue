@@ -6,6 +6,7 @@ import GameArticleHero from '../../../src/features/games/components/GameArticleH
 import PersistentSiteChrome from '../../../src/components/chrome/PersistentSiteChrome.vue'
 import NotFoundPage from '../../../src/app/NotFoundPage.vue'
 import BurnIntro from './components/BurnIntro.vue'
+import SunriseEntry from './components/SunriseEntry.vue'   // ← 新增：太阳入场动画
 import { data as homeSections } from '../data/home.data.js'
 import {
   useSiteApplication
@@ -111,6 +112,13 @@ const {
           : ['我们的生命太过短暂', '没有那么多时间可供憎恨']"
       />
     </ClientOnly>
+
+    <!-- 太阳入场：仅子页面且 frontmatter.sunriseEntry 为 true 时触发 -->
+    <ClientOnly>
+      <SunriseEntry
+        v-if="isGamePage && frontmatter.sunriseEntry"
+        :once-per-session="false"
+      />
+    </ClientOnly>
   </div>
 </template>
-
