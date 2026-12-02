@@ -105,6 +105,11 @@ export default defineConfig({
     ['meta', { property: 'og:image', content: SITE_LOGO_URL }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
     ['meta', { name: 'theme-color', content: '#070b18' }],
+    // 本站只有深色主题。color-scheme 让浏览器在 CSS 加载前就按深色渲染；
+    // darkreader-lock 告诉 Dark Reader 扩展本页已是深色，不要再改色，
+    // 否则它会把深色配色和星空画面重新调一遍，导致颜色失真。
+    ['meta', { name: 'color-scheme', content: 'dark' }],
+    ['meta', { name: 'darkreader-lock' }],
     ['script', { type: 'application/ld+json' }, JSON.stringify(siteJsonLd)]
   ],
   /**
